@@ -92,3 +92,9 @@ onMounted(() => {
 });
 </script>
 ```
+
+## References
+* R.P. Marin, A. Jurco, A. Burattin, A. Rivkin:  
+  [petrinet-io: An Extensible Library for Petri Net Modeling and Simulation](https://andrea.burattin.net/publications/2026-bpm-demo).  
+  In *Proceedings of the BPM 2026 Best Dissertation Award, Doctoral Consortium, and Demonstration & Resources Forum*; Toronto, Canada; September 27-October 2 2026; CEUR-WS.org 2026.
+
